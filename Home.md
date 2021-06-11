@@ -1,4 +1,4 @@
-Bem vindo a Wiki do desafio_quality, aqui você vai encontrar links úteis e documentações referentes ao projeto. <br>
+Bem vindo a Wiki do desafio_quality, aqui você vai encontrar referências e documentações relacionadas ao desafio. <br>
 
 Documentos: <br>
 
